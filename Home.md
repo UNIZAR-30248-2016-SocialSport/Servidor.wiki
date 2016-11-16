@@ -5,7 +5,7 @@ Siguiendo este tutorial, la varible %CATALINA_HOME% mencionada posteriormente es
 
 ## Lanzar Tomcat con el war:
 copiar el war del servidor (ROOT.war) generado en la carpeta /webapps mediante gradle build o gradle war y copiarlo a la carpeta %CATALINA_HOME%\webapps, también accesible mediante la ruta donde ha sido instalado tomcat, en la carpeta webapps
-Lanzar el servidor Tomcat (%CATALINA_HOME%\bin\startup.bat) por defecto y acceder mediante la url localhost:puerto (por defecto el puerto es 8080, modificable en %CATALINA_HOME%\conf\server.xml).
+Lanzar el servidor Tomcat (%CATALINA_HOME%\bin\startup.bat) por defecto y acceder mediante la url localhost:puerto/Servidor (por defecto el puerto es 8080 y /Servidor es el nombre del war, modificable en %CATALINA_HOME%\conf\server.xml).
 
 ## Lanzar Tomcat con eclipse:
 Ejecutar gradle eclipse para crear los ficheros para el workspace.
